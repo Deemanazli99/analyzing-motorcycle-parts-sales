@@ -67,4 +67,7 @@ The data covers only three months and measures revenue rather than profit, so th
 
 The analysis highlights differences in wholesale revenue across product lines, months, and warehouse locations, showing that revenue was concentrated in Frame & body and Suspension & traction, in the Central warehouse, and in August.
 ---
+## Project Notebook
 
+**For the complete SQL queries, data exploration, visualizations, detailed interpretations, and conclusions, visit the [full Kaggle notebook](https://www.kaggle.com/code/dimanazli/analyzing-motorcycle-parts-sales).**
+- The notebook is also in this repository: analyzing-motorcycle-parts-sales.ipynb
