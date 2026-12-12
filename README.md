@@ -59,15 +59,12 @@ Key findings include:
 
 - **Revenue Distribution:** Performance varied across product lines and warehouses, with some product categories contributing more strongly at particular locations.
 ---------
-**Limitations**
+## Limitations
 
 The data covers only three months and measures revenue rather than profit, so the results describe this period and not a long-term trend.
 
-**Conclusion**
+## Conclusion
 
 The analysis highlights differences in wholesale revenue across product lines, months, and warehouse locations, showing that revenue was concentrated in Frame & body and Suspension & traction, in the Central warehouse, and in August.
 ---
-**Project Notebook**
-View the complete analysis on Kaggle
-The notebook is also in this repository: analyzing-motorcycle-parts-sales.ipynb. It loads the dataset from a Kaggle input path, so to run it elsewhere, update the file path in the first code cell.
-**For the complete SQL queries, revenue calculations, visualizations, and detailed analysis, visit the [full Kaggle notebook](https://www.kaggle.com/code/dimanazli/analyzing-motorcycle-parts-sales).**
+
