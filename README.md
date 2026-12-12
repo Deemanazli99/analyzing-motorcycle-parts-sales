@@ -58,6 +58,8 @@ Key findings include:
   
 
 - **Revenue Distribution:** Performance varied across product lines and warehouses, with some product categories contributing more strongly at particular locations.
+
+  <img width="1090" height="590" alt="__results___14_0 (1)" src="https://github.com/Deemanazli99/analyzing-motorcycle-parts-sales/blob/main/dashboard.jpeg" />
 ---------
 ## Limitations
 
@@ -66,6 +68,7 @@ The data covers only three months and measures revenue rather than profit, so th
 ## Conclusion
 
 The analysis highlights differences in wholesale revenue across product lines, months, and warehouse locations, showing that revenue was concentrated in Frame & body and Suspension & traction, in the Central warehouse, and in August.
+
 ---
 ## Project Notebook
 
