@@ -41,13 +41,13 @@ SQL was used to calculate net revenue by product line, month, and warehouse, acc
 
 Key findings include:
 
-- **Product Line Performance:** Frame & body generated the highest overall net revenue ($39,083), followed by Suspension & traction. Miscellaneous recorded the lowest revenue ($15,590).
+- **Product Line Performance** : Frame & body generated the highest overall net revenue ($39,083), followed by Suspension & traction ($37,912). Together they account for about half of net revenue. Miscellaneous recorded the lowest revenue ($15,590).
 
 
    <img width="1090" height="590" alt="__results___14_0 (1)" src="https://github.com/user-attachments/assets/b9efbd1e-ef34-449d-8c06-e4579494dd45" />
    
 
-- **Monthly Performance:** August was the strongest month for wholesale net revenue, outperforming June and July.
+- **Monthly Performance:** August was the strongest month for wholesale net revenue ($60,842), about 25% higher than June ($48,609) and July ($48,595), which were almost identical.
 
   <img width="989" height="589" alt="__results___17_0 (2)" src="https://github.com/user-attachments/assets/145cf5d3-11e5-490f-b772-05336f6a10a5" />
   
@@ -58,8 +58,16 @@ Key findings include:
   
 
 - **Revenue Distribution:** Performance varied across product lines and warehouses, with some product categories contributing more strongly at particular locations.
+---------
+**Limitations**
 
+The data covers only three months and measures revenue rather than profit, so the results describe this period and not a long-term trend.
 
+**Conclusion**
+
+The analysis highlights differences in wholesale revenue across product lines, months, and warehouse locations, showing that revenue was concentrated in Frame & body and Suspension & traction, in the Central warehouse, and in August.
 ---
-
+**Project Notebook**
+View the complete analysis on Kaggle
+The notebook is also in this repository: analyzing-motorcycle-parts-sales.ipynb. It loads the dataset from a Kaggle input path, so to run it elsewhere, update the file path in the first code cell.
 **For the complete SQL queries, revenue calculations, visualizations, and detailed analysis, visit the [full Kaggle notebook](https://www.kaggle.com/code/dimanazli/analyzing-motorcycle-parts-sales).**
