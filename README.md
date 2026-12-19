@@ -72,5 +72,5 @@ The analysis highlights differences in wholesale revenue across product lines, m
 ---
 ## Project Notebook
 
-**For the complete SQL queries, data exploration, visualizations, detailed interpretations, and conclusions, visit the [full Kaggle notebook](https://www.kaggle.com/code/dimanazli/analyzing-motorcycle-parts-sales).**
+- For the complete SQL queries, data exploration, visualizations, detailed interpretations, and conclusions, visit the [full Kaggle notebook](https://www.kaggle.com/code/dimanazli/analyzing-motorcycle-parts-sales).
 - The notebook is also in this repository: analyzing-motorcycle-parts-sales.ipynb
