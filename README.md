@@ -59,7 +59,7 @@ Key findings include:
 
 - **Revenue Distribution:** Performance varied across product lines and warehouses, with some product categories contributing more strongly at particular locations.
 
-  <img width="1090" height="590" alt="__results___14_0 (1)" src="https://github.com/Deemanazli99/analyzing-motorcycle-parts-sales/blob/main/dashboard.jpeg" />
+
 ---------
 ## Limitations
 
